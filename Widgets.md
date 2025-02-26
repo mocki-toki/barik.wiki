@@ -1,6 +1,21 @@
 # Widgets
 
 Widgets are elements that are placed on barik. For example: time, battery indicator.
+The `widgets` section in the configuration is responsible for widget settings. You can configure the displayed widgets using `displayed` property in the desired order. Widgets can be duplicated and customized individually using `= {}` construction if needed (see the commented-out `default.time` example).
+
+```toml
+[widgets]
+displayed = [ # widgets on menu bar
+    "default.spaces",
+    "spacer",
+    "default.nowplaying",
+    "default.network",
+    "default.battery",
+    "divider",
+    # { "default.time" = { time-zone = "America/Los_Angeles", format = "E d, hh:mm" } },
+    "default.time",
+]
+```
 
 ## Default widgets
 
