@@ -5,6 +5,9 @@
 ## Default widgets
 
 ### default.spaces
-### default.spaces
-### default.spaces
-### default.spaces
+### spacer
+### default.nowplaying
+### default.network
+### default.battery
+### divider
+### default.time
