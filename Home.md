@@ -1,1 +1,1 @@
-Welcome to the barik wiki!
+Welcome to the barik wiki! Check right menu for navigate.
