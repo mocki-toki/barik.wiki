@@ -95,3 +95,7 @@ calendar.show-events = true
 # calendar.allow-list = ["Home", "Personal"] # show only these calendars
 # calendar.deny-list = ["Work", "Boss"] # show all calendars except these
 ```
+
+## Third-party widgets
+
+The Extension API is in development; you can suggest your ideas to help with the implementation: https://github.com/mocki-toki/barik/issues/44
