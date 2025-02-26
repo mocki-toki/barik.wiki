@@ -1,5 +1,3 @@
-# Widgets
-
 Widgets are elements that are placed on barik. For example: time, battery indicator.
 The `widgets` section in the configuration is responsible for widget settings. You can configure the displayed widgets using `displayed` property in the desired order. Widgets can be duplicated and customized individually using `= {}` construction if needed (see the commented-out `default.time` example).
 
