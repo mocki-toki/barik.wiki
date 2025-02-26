@@ -1,6 +1,6 @@
 # Widgets
 
-Виджеты — это элементы, которые располагаются на barik.
+Widgets are elements that are placed on barik. For example: time, battery indicator.
 
 ## Default widgets
 
